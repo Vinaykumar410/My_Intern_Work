@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+form input,
+form textarea,
+form button {
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+}
+
+form input[type="file"] {
+    padding: 5px;
+}
+
+a {
+    color: red;
+    text-decoration: none;
+    margin-right: 10px;
+}
+td > a{
+    padding: 5px 5px;
+    background-color: aqua;
+    border-radius: 3px;
+}
+a[href="manage_courses.php"]{
+    background-color: #7185d4;
+    padding: 5px 5px;
+    border-radius: 4px;
+    margin-bottom: 50px;
+}

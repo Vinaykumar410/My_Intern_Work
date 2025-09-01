@@ -1,0 +1,8 @@
+body { font-family: Arial; background: #f4f4f4; }
+
+.container { max-width: 800px; margin: auto; background: white; padding: 20px; border-radius: 8px; }
+h2 { margin-top: 0; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { padding: 10px; border: 1px solid #ccc; text-align: left; }
+a { color: red; text-decoration: none; }
+td >a{padding: 5px 5px; background-color: aqua;border-radius: 3px;}
